@@ -1,3 +1,8 @@
+// Real Deal — Black Friday 2026
+// Entry for make.fun bounty black-friday-deal-finder-01.
+// The program hands in the deal-finder site in app/ (32 deals checked
+// 27 Nov 2026, each with store link, sale price, usual price and check
+// time) plus its screenshots/, and writes /output/dossier.json.
 // A working black-friday-deal-finder-01 entry (Node 22, standard library only): the site is this directory's app/
 // folder, plain static files a browser opens at app/index.html (ES modules, CSS, no build step), its deals held in its
 // own files: nothing it runs, styles or shows loads over the network, and each deal links out to its store. The program
